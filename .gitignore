@@ -1,3 +1,9 @@
 *.tmp
 *.bak
 .DS_Store
+
+# Noctalia plugin catalog clones (own git repos, fetched locally)
+files/home/.config/noctalia/plugins/sources/*/repo/
+
+# Generated secrets archive larger than GitHub's 100 MB file limit
+secrets/local_state_noctalia.tar.gz.age
