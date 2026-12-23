@@ -1,0 +1,24 @@
+{
+  "Applications": [
+    "/usr/share/applications/gimp.desktop",
+    "/usr/share/applications/steam.desktop",
+    "/usr/share/applications/discord.desktop",
+    "/usr/share/applications/org.kde.dolphin.desktop",
+    "/usr/share/applications/com.heroicgameslauncher.hgl.desktop",
+    "/usr/share/applications/org.inkscape.Inkscape.desktop",
+    "/usr/share/applications/unityhub.desktop",
+    "/usr/share/applications/firefox.desktop",
+    "/usr/share/applications/btop.desktop",
+    "/home/pd/.local/share/applications/soundux.desktop",
+    "/usr/share/applications/soundux.desktop",
+    "/usr/share/applications/dev.lemmy.swash.desktop",
+    "/usr/share/applications/org.gnome.Nautilus.desktop",
+    "/usr/share/applications/com.obsproject.Studio.desktop",
+    "/usr/share/applications/obsidian.desktop",
+    "/usr/share/applications/com.vysp3r.ProtonPlus.desktop",
+    "/usr/share/applications/heroic.desktop",
+    "/usr/share/applications/v2rayN-bin.desktop",
+    "/usr/share/applications/code-oss.desktop",
+    "/home/pd/.local/share/applications/unityhub-unity-editor.desktop"
+  ]
+}

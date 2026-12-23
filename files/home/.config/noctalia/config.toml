@@ -1,0 +1,5 @@
+[theme.templates.user.modernz]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/modernz.conf"
+output_path = "$XDG_CONFIG_HOME/noctalia/generated/modernz-colors.conf"
+post_hook = "bash \"$HOME/.config/noctalia/templates/apply-modernz.sh\""
+hook_async = false

@@ -1,0 +1,3000 @@
+{
+  "change_serial": 391,
+  "entries": [
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 163,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "https://github.com/traypos",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789406439277,
+        "icon": null,
+        "id": 79,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9c14a0c5ea05c2f09794096030700bb4.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789406433277,
+        "summary": "⁨Toyota camry 150 тыс. рублей⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 165,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "You have a pending party invitation",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789412401603,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 80,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789412399103,
+        "summary": "Party Invitation",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 167,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789412500059,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 81,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789412497559,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 169,
+      "notification": {
+        "actions": [
+          "default",
+          "Action"
+        ],
+        "app_name": "kitty",
+        "body": "~/ paru -Syu",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789486101565,
+        "icon": "/usr/lib/kitty/logo/kitty.png",
+        "id": 83,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789486095565,
+        "summary": "Done in 47s",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 171,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "You have a pending party invitation",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789496334804,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 84,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789496332304,
+        "summary": "Party Invitation",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 173,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789496518619,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 85,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789496516119,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 175,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789563804780,
+        "icon": null,
+        "id": 86,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_d532e0e02411bcc95a7b687d80b62e39.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789563798780,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 178,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "чота с инетом",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789563920483,
+        "icon": null,
+        "id": 87,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_d532e0e02411bcc95a7b687d80b62e39.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789563914483,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 181,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Похоже, что вы более 3 минут единолично занимали линию. Служба контроля трафика попросила отключить вас для экономии. Трафик счёт любит!",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789565810603,
+        "icon": null,
+        "id": 88,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_a38300c12b1ee0841614011ed51899a4.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789565804603,
+        "summary": "Clyde",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 184,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен image.png",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789568995420,
+        "icon": null,
+        "id": 89,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_d532e0e02411bcc95a7b687d80b62e39.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789568989420,
+        "summary": "⁨Toyota camry 150 тыс. рублей⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 186,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен Gemini_Generated_Image_lrgbnmlrgbnmlrgb.jpg",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789570531733,
+        "icon": null,
+        "id": 90,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_d532e0e02411bcc95a7b687d80b62e39.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789570525733,
+        "summary": "⁨Toyota camry 150 тыс. рублей⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 188,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "remote: Invalid username or token. Password authentication is not supported for Git operations.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789576427961,
+        "icon": null,
+        "id": 91,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_d532e0e02411bcc95a7b687d80b62e39.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789576421961,
+        "summary": "⁨Toyota camry 150 тыс. рублей⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 191,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Похоже, что вы более 3 минут единолично занимали линию. Служба контроля трафика попросила отключить вас для экономии. Трафик счёт любит!",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789587157036,
+        "icon": null,
+        "id": 92,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_a38300c12b1ee0841614011ed51899a4.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789587151036,
+        "summary": "Clyde",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 194,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789652631029,
+        "icon": null,
+        "id": 93,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789652625029,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 196,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789662474109,
+        "icon": null,
+        "id": 94,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789662468109,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 199,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Похоже, что вы более 3 минут единолично занимали линию. Служба контроля трафика попросила отключить вас для экономии. Трафик счёт любит!",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789665597699,
+        "icon": null,
+        "id": 95,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_7e2fbbca8e9ae7bcd8ac602d70c61e07.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789665591699,
+        "summary": "Clyde",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 202,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789668830505,
+        "icon": null,
+        "id": 96,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789668824505,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 204,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "я еще один коммит ща сделаю",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670289120,
+        "icon": null,
+        "id": 97,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670283120,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 206,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "можно же?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670293388,
+        "icon": null,
+        "id": 98,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670287388,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 209,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "на слайдере",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670373556,
+        "icon": null,
+        "id": 99,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670367556,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 211,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "ты сам добавишь или мне",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670466779,
+        "icon": null,
+        "id": 100,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670460779,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 213,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "на префабе",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670490758,
+        "icon": null,
+        "id": 101,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670484758,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 216,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "окей",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670493373,
+        "icon": null,
+        "id": 102,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670487373,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 218,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен image.png",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670602974,
+        "icon": null,
+        "id": 103,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670596974,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 220,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "неудобно",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670605417,
+        "icon": null,
+        "id": 104,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670599417,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 223,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "и не будет видно",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670627668,
+        "icon": null,
+        "id": 105,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670621668,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 225,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "чуток сдвинул",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670659229,
+        "icon": null,
+        "id": 106,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670653229,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 228,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "все готово",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670702562,
+        "icon": null,
+        "id": 107,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670696562,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 230,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "не будет",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789670743513,
+        "icon": null,
+        "id": 108,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789670737513,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 232,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "я картинки собираю",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671145219,
+        "icon": null,
+        "id": 109,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671139219,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 234,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "а ты закачал",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671147580,
+        "icon": null,
+        "id": 110,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671141580,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 236,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "что я сделал",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671150448,
+        "icon": null,
+        "id": 111,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671144448,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 239,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "хорошо",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671162251,
+        "icon": null,
+        "id": 112,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671156251,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 242,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "да",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671424940,
+        "icon": null,
+        "id": 113,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671418940,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 244,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "lf",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671424947,
+        "icon": null,
+        "id": 114,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671418947,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 247,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "думаешь стоит отображать?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671434346,
+        "icon": null,
+        "id": 115,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671428346,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 249,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "так тогда сделаем?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671477381,
+        "icon": null,
+        "id": 116,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671471381,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 251,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "ну давай добавим",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671532719,
+        "icon": null,
+        "id": 117,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671526719,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 254,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "если ты так хочешь",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789671536821,
+        "icon": null,
+        "id": 118,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789671530821,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 257,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "нет",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789672420891,
+        "icon": null,
+        "id": 119,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789672414891,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 259,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "они же на старой",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789672427319,
+        "icon": null,
+        "id": 120,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789672421319,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 262,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "хуйне",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789672428743,
+        "icon": null,
+        "id": 121,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789672422743,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 265,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "как прогресс?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674110953,
+        "icon": null,
+        "id": 122,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674104953,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 267,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "или могу свое добавлять",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674175083,
+        "icon": null,
+        "id": 123,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674169083,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 269,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "первый уровень 150 кликов\n2 - 350\n3 - 600\n4 - 1000\n5 - 1500\n6 - 2250\n7 - 2700\n8 - 3500\n9 - 4000\n10 - 6000",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674313755,
+        "icon": null,
+        "id": 124,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674307755,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 271,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "гит пулл",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674347589,
+        "icon": null,
+        "id": 125,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674341589,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 273,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "и все да?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674351315,
+        "icon": null,
+        "id": 126,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674345315,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 275,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "за все время тогда",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674397648,
+        "icon": null,
+        "id": 127,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674391648,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 277,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "я думал просто по кликам сделаем",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674404609,
+        "icon": null,
+        "id": 128,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674398609,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 279,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789674456354,
+        "icon": null,
+        "id": 129,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_b99022e40f94c33c3afb747543b9d5be.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789674450354,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": true,
+      "close_reason": null,
+      "event_serial": 280,
+      "notification": {
+        "actions": [],
+        "app_name": "CachyOS Update",
+        "body": "Reboot is recommended due to the upgrade of core system package(s).",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789677327079,
+        "icon": "system-reboot",
+        "id": 130,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789677317079,
+        "summary": "Reboot recommended!",
+        "timeout": 10000,
+        "urgency": "critical"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 282,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "0 м/c исправить \nанимации\n+1 за клик отображение \nсделать магазин полность",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789723484991,
+        "icon": null,
+        "id": 131,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789723478991,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 284,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "добавить релкламу яг",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789723502943,
+        "icon": null,
+        "id": 132,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789723496943,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 287,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "добавть звуки",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789723723812,
+        "icon": null,
+        "id": 133,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789723717812,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 290,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен SLIDERKNOPKA.png",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789723742220,
+        "icon": null,
+        "id": 134,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789723736220,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 292,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен BayKnopka.png",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789723752746,
+        "icon": null,
+        "id": 135,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789723746746,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 294,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Отправлен image.png",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789724282287,
+        "icon": null,
+        "id": 136,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789724276287,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 297,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "traypos начинает звонок.",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789806059570,
+        "icon": null,
+        "id": 137,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789806053570,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 299,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "цены",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789811857702,
+        "icon": null,
+        "id": 138,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789811851702,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 301,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "а прогрессию?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789811859688,
+        "icon": null,
+        "id": 139,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789811853688,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 303,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "я ничо не менял вроле",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789811943597,
+        "icon": null,
+        "id": 140,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789811937597,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 306,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "давай",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789811966752,
+        "icon": null,
+        "id": 141,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789811960752,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 309,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "еще нужно будет поменять размер префаба за клик",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789812035552,
+        "icon": null,
+        "id": 142,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789812029552,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 312,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "если цифры большие то не всегда помещается",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789812060501,
+        "icon": null,
+        "id": 143,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789812054501,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 314,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "как успехи?",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789813597145,
+        "icon": null,
+        "id": 144,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789813591145,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 316,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "ничоси",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789813661264,
+        "icon": null,
+        "id": 145,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789813655264,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 319,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "красава",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1789814341941,
+        "icon": null,
+        "id": 146,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05b0d84b8099e73436540b533963b245.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789814335941,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 321,
+      "notification": {
+        "actions": [],
+        "app_name": "CachyOS Update",
+        "body": "Reboot is recommended due to the upgrade of core system package(s).",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789816223157,
+        "icon": "system-reboot",
+        "id": 147,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789816213157,
+        "summary": "Reboot recommended!",
+        "timeout": 10000,
+        "urgency": "critical"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 323,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789829525847,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 148,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789829523347,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 325,
+      "notification": {
+        "actions": [
+          "default",
+          "Activate"
+        ],
+        "app_name": "Firefox",
+        "body": "/home/pd/Downloads/как делали бразильский фонкmeme сигма рекомендации meme рек топ.mp4",
+        "category": null,
+        "desktop_entry": "firefox",
+        "expiry_wall_ms": 1789918925906,
+        "icon": null,
+        "id": 149,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_42dd352df7e0a3d8dc4ac26c25d8f779.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1789918919906,
+        "summary": "Download complete",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 328,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "You have a pending party invitation",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789997566804,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 150,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789997564304,
+        "summary": "Party Invitation",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 329,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "You have a pending party invitation",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789997569019,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 151,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789997566519,
+        "summary": "Party Invitation",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 331,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1789997771583,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 152,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1789997769083,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 333,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790000366630,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 153,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790000364130,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 335,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790001812094,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 154,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790001809594,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 337,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790004268686,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 155,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790004266186,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 339,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790007301581,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 156,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790007299081,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 341,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790008532158,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 157,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790008529658,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 343,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790010016792,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 158,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790010014292,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 345,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790010032618,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 159,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790010030118,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 347,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790011842355,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 160,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790011839855,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 349,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790013361699,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 161,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790013359199,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 351,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790013418231,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 162,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790013415731,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 353,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790013535229,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 163,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790013532729,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 355,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790013583150,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 164,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790013580650,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 357,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790015531132,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 165,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790015528632,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "dismissed",
+      "event_serial": 359,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "https://klipy.com/gifs/book-of-ra-online-casino",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790017973324,
+        "icon": null,
+        "id": 166,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_1978c6d735eee10b765999b54d0a8455.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790017967324,
+        "summary": "⁨Enot_v1⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 362,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "https://klipy.com/gifs/ico-cto-dalse",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790018096410,
+        "icon": null,
+        "id": 167,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_1978c6d735eee10b765999b54d0a8455.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790018090410,
+        "summary": "⁨Enot_v1⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 364,
+      "notification": {
+        "actions": [
+          "default",
+          "Action"
+        ],
+        "app_name": "kitty",
+        "body": "~/ paru -S inkscape ",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790094970906,
+        "icon": "/usr/lib/kitty/logo/kitty.png",
+        "id": 168,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790094964906,
+        "summary": "Done in 12s",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 367,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "пока скачивается",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790163249411,
+        "icon": null,
+        "id": 169,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_8d262588157c42aa92b48d9c9ac6b733.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790163243411,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 369,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "обнова",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790163344353,
+        "icon": null,
+        "id": 170,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_8d262588157c42aa92b48d9c9ac6b733.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790163338353,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 372,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "в кс е",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790163345691,
+        "icon": null,
+        "id": 171,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_8d262588157c42aa92b48d9c9ac6b733.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790163339691,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 375,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "я же ток комп включил",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790163352453,
+        "icon": null,
+        "id": 172,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_8d262588157c42aa92b48d9c9ac6b733.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790163346453,
+        "summary": "traypos",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "dismissed",
+      "event_serial": 377,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "Модерация вашей игры (ID 609406) еще не началась. Дело в том, что раньше все заявки попадали в общую воронку на входе. Теперь поток дополнительно фильтруется и приоритизируется еще до того, как заявка попадает в руки модерации.\n\nДля старых аккаунтов с историей и качественными проектами очередь стала быстрее. Для новых аккаунтов и первых публикаций ожидание до начала модерации может занимать больше недели, точных сроков подсказать не можем, они зависят от текущей нагрузки. Когда модерация игры начнется, она продлится до 5 рабочих дней.\n\nПеред отправкой на модер",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790171550579,
+        "icon": null,
+        "id": 173,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_8d262588157c42aa92b48d9c9ac6b733.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790171544579,
+        "summary": "⁨Toyota camry 150 тыс. рублей⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 379,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Your game is ready",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790184833889,
+        "icon": "/data/hdd/games/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 174,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790184831389,
+        "summary": "Matchmaking Status",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 382,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "https://store.steampowered.com/app/4146760/Apocalypter/",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790187102568,
+        "icon": null,
+        "id": 175,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_dc0dee9803934d89dad5239e0fbe55d3.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790187096568,
+        "summary": "⁨Enot_v1⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 385,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "discord",
+        "body": "https://tenor.com/view/lethal-company-missed-jump-fall-falling-cliff-gif-27843922257651494",
+        "category": null,
+        "desktop_entry": "discord",
+        "expiry_wall_ms": 1790187899205,
+        "icon": null,
+        "id": 176,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_dc0dee9803934d89dad5239e0fbe55d3.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "received_wall_ms": 1790187893205,
+        "summary": "⁨Enot_v1⁩ (⁨#общее⁩, ⁨Текстовые каналы⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 387,
+      "notification": {
+        "actions": [
+          "default",
+          "Action"
+        ],
+        "app_name": "kitty",
+        "body": "~/ sudo dd if=/home/pd/Downloads/nixos-graphical-26.05.10478.1bc55b9def81-x86_64-linux.iso of=/dev/sdc1 bs=4M status=progress && sync",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790233923599,
+        "icon": "/usr/lib/kitty/logo/kitty.png",
+        "id": 177,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790233917599,
+        "summary": "Done in 2m 12s",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 389,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "heroic",
+        "body": "Uninstalled",
+        "category": null,
+        "desktop_entry": "heroic",
+        "expiry_wall_ms": 1790244968145,
+        "icon": null,
+        "id": 178,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790244962145,
+        "summary": "The House in Fata Morgana",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 391,
+      "notification": {
+        "actions": [],
+        "app_name": "CachyOS Update",
+        "body": "Reboot is recommended due to the upgrade of core system package(s).",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1790245311271,
+        "icon": "system-reboot",
+        "id": 179,
+        "image_data": null,
+        "origin": "external",
+        "received_wall_ms": 1790245301271,
+        "summary": "Reboot recommended!",
+        "timeout": 10000,
+        "urgency": "critical"
+      },
+      "seen": false
+    }
+  ],
+  "next_id": 180,
+  "version": 2
+}

@@ -1,0 +1,11 @@
+[security_migrations]
+calendar_credentials_v1 = true
+
+[template_store]
+sort = "category_asc"
+
+[theme_templates]
+applied_builtin_ids = "btop gtk3 gtk4 hyprland kitty niri qt"
+
+[wallpaper_panel]
+flatten = false

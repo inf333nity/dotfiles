@@ -1,0 +1,14 @@
+antigravity-cli
+bibata-cursor-theme-bin
+clash-verge-rev-bin
+deepseek-harness-bin
+downgrade
+dsh-tui-bin
+epic-games-launcher-bin
+heroic-games-launcher-bin
+paru-git
+photocraft-bin
+protonplus
+python-pywalfox
+ttf-font-logos
+ventoy-bin

@@ -1,0 +1,4 @@
+[templates.uosc]
+input_path = "~/.config/noctalia/templates/uosc.conf"
+output_path = "~/.config/mpv/script-opts/uosc.conf"
+

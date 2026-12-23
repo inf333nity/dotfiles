@@ -1,0 +1,49 @@
+[settings]
+# Optional AUR helper ("paru" or "yay"). Auto-installed if set; omit to skip AUR packages.
+aur_helper = "paru"
+
+[packages]
+ignore = [
+  # "nvidia-*",
+]
+
+[home]
+paths = [
+  ".config/hypr",
+  ".config/gtk-3.0",
+  ".config/gtk-4.0",
+  ".config/imv",
+  ".config/kitty",
+  ".config/mpv",
+  ".config/noctalia",
+  ".config/nvim",
+  ".config/paru",
+  ".config/qt5ct",
+  ".config/qt6ct",
+  ".config/systemd",
+  ".config/xsettingsd",
+  ".config/yazi",
+  ".config/starship.toml",
+  "Pictures/Wallpapers",
+]
+
+[secrets]
+paths = [
+  ".ssh",
+  ".config/fish",
+  ".local/state/noctalia",
+  ".gitconfig",
+  ".Xresources",
+  ".local/share/io.github.clash-verge-rev.clash-verge-rev",
+]
+
+[system]
+paths = [
+  "/etc/sudoers.d/10-pwefeedback",
+  "/etc/sddm.conf.d",
+]
+
+[audit]
+ignore = [
+  "/etc/NetworkManager/system-connections/*",
+]

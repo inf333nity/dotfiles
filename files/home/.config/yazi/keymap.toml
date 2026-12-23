@@ -1,0 +1,40 @@
+# Yazi keymap configuration (Yazi 26.x)
+# https://yazi-rs.github.io/docs/configuration/keymap
+
+# Smart enter: open files or enter directories with l / Enter
+[[mgr.prepend_keymap]]
+on   = "l"
+run  = "plugin smart-enter"
+desc = "Enter directory or open file(s)"
+
+[[mgr.prepend_keymap]]
+on   = "<Enter>"
+run  = "plugin smart-enter"
+desc = "Enter directory or open file(s)"
+
+# Open with... menu (choose application)
+[[mgr.prepend_keymap]]
+on   = "O"
+run  = "open --interactive"
+desc = "Open selected file(s) interactively"
+
+# Compress selected files with ouch.yazi (type e.g. archive.zip, archive.tar.zst, archive.7z)
+[[mgr.prepend_keymap]]
+on   = "C"
+run  = "plugin ouch"
+desc = "Compress selected file(s) with ouch"
+
+# Extract hovered/selected archive(s) right here in one keypress
+[[mgr.prepend_keymap]]
+on   = "E"
+run  = "shell -- ouch d -y %s"
+desc = "Extract archive(s) here with ouch"
+
+# Yank inside Yazi + copy actual files to Wayland clipboard (Ctrl+V in browser/Discord/Nemo)
+[[mgr.prepend_keymap]]
+on   = "y"
+run  = [
+  '''shell -- python3 -c 'import sys, urllib.parse, os; print("\n".join("file://" + urllib.parse.quote(os.path.abspath(p)) for p in sys.argv[1:]))' %s | wl-copy -t text/uri-list >/dev/null 2>&1''',
+  "yank",
+]
+desc = "Yank and copy file(s) to Wayland clipboard"
