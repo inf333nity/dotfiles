@@ -24,7 +24,7 @@ paths = [
   ".config/xsettingsd",
   ".config/yazi",
   ".config/starship.toml",
-  "Pictures/Wallpapers",
+  "media/pictures/wallpapers",
 ]
 
 [secrets]
@@ -41,6 +41,11 @@ paths = [
 paths = [
   "/etc/sudoers.d/10-pwefeedback",
   "/etc/sddm.conf.d",
+]
+
+[services]
+enable = [
+  "sddm",
 ]
 
 [audit]

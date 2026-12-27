@@ -1,12 +1,7 @@
---Cursor change
+---------------------------------------------
+-------------------General-------------------
+---------------------------------------------
 
-hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
-hl.env("XCURSOR_SIZE", "22")
-
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
-hl.env("HYPRCURSOR_SIZE", "22")
-
---Window stile
 hl.config({
 	general = {
 		gaps_in = 5,
@@ -19,20 +14,21 @@ hl.config({
 			inactive_border = "rgba(595959aa)",
 		},
 
-		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
 		resize_on_border = false,
-
-		-- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
 		allow_tearing = false,
-
 		layout = "scrolling",
 	},
+})
 
+---------------------------------------------
+-----------------Decoration------------------
+---------------------------------------------
+
+hl.config({
 	decoration = {
 		rounding = 0,
 		rounding_power = 1,
 
-		-- Change transparency of focused and unfocused windows
 		active_opacity = 1.0,
 		inactive_opacity = 1.0,
 
@@ -51,6 +47,10 @@ hl.config({
 		},
 	},
 })
+
+---------------------------------------------
+-------------------Groups--------------------
+---------------------------------------------
 
 hl.config({
 	group = {

@@ -1,22 +1,7 @@
--- Cursor not change focused windows
+---------------------------------------------
+--------------------Steam--------------------
+---------------------------------------------
 
-hl.config({
-	cursor = {
-		no_warps = true,
-		warp_on_change_workspace = 0,
-	},
-})
-
---Maximize on solo window
---
-hl.config({
-	scrolling = {
-		fullscreen_on_one_column = true,
-	},
-})
-
---floatin on center
---
 hl.window_rule({
 	name = "steam-popups",
 	match = {
@@ -25,6 +10,10 @@ hl.window_rule({
 	},
 	float = true,
 })
+
+---------------------------------------------
+----------------Share picker-----------------
+---------------------------------------------
 
 hl.window_rule({
 	name = "share-picker-float",
@@ -36,7 +25,44 @@ hl.window_rule({
 	pin = true,
 	size = { 600, 400 },
 })
---hl.window_rule({
---match = { float = true },
---center = true,
---})
+
+---------------------------------------------
+------------------Maximize-------------------
+---------------------------------------------
+
+hl.window_rule({
+	name = "suppress-maximize-events",
+	match = { class = ".*" },
+
+	suppress_event = "maximize",
+})
+
+---------------------------------------------
+------------------XWayland-------------------
+---------------------------------------------
+
+hl.window_rule({
+	name = "fix-xwayland-drags",
+	match = {
+		class = "^$",
+		title = "^$",
+		xwayland = true,
+		float = true,
+		fullscreen = false,
+		pin = false,
+	},
+
+	no_focus = true,
+})
+
+---------------------------------------------
+----------------Hyprland Run-----------------
+---------------------------------------------
+
+hl.window_rule({
+	name = "move-hyprland-run",
+	match = { class = "hyprland-run" },
+
+	move = "20 monitor_h-120",
+	float = true,
+})

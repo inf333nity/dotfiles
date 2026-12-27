@@ -1,3 +1,23 @@
 [flavor]
 dark = "noctalia"
 light = "noctalia"
+
+[icon]
+prepend_dirs = [
+	{ name = "ai", text = "󰚩" },
+	{ name = "desktop", text = "" },
+	{ name = "development", text = "" },
+	{ name = "docs", text = "" },
+	{ name = "documents", text = "" },
+	{ name = "downloads", text = "" },
+	{ name = "games", text = "" },
+	{ name = "library", text = "" },
+	{ name = "media", text = "" },
+	{ name = "movies", text = "" },
+	{ name = "music", text = "" },
+	{ name = "pictures", text = "" },
+	{ name = "projects", text = "" },
+	{ name = "public", text = "" },
+	{ name = "templates", text = "" },
+	{ name = "videos", text = "" },
+]

@@ -1,3 +1,7 @@
+---------------------------------------------
+-------------Keyboard and mouse--------------
+---------------------------------------------
+
 hl.config({
 	input = {
 		kb_layout = "us,ru",
@@ -8,8 +12,19 @@ hl.config({
 
 		follow_mouse = 0,
 
-		sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
+		sensitivity = 0,
 		accel_profile = "flat",
 		force_no_accel = true,
+	},
+})
+
+---------------------------------------------
+-------------------Cursor--------------------
+---------------------------------------------
+
+hl.config({
+	cursor = {
+		no_warps = true,
+		warp_on_change_workspace = 0,
 	},
 })
